@@ -1,6 +1,6 @@
 # Otomasi Pengujian dengan Playwright & GitHub Actions
 
-![Playwright Tests](https://github.com/<Aldiadelisa>/pw-saucedemo-<6304240034>/actions/workflows/playwright.yml/badge.svg)
+![Playwright Tests](https://github.com/Aldiadelisa/pw-saucedemo--6304240034-/actions/workflows/playwright.yml/badge.svg)
 
 Proyek praktikum mata kuliah **Pengujian dan Pemeliharaan Perangkat Lunak** (D4 Rekayasa Perangkat Lunak, Politeknik Negeri Bengkalis) menggunakan Playwright, Page Object Model (POM), dan GitHub Actions[cite: 1].
 
